@@ -97,7 +97,7 @@ services:
 
 ### 2. Clone the Repository
 ```powershell
-git clone [https://github.com/dishalahoti16/cicd-github-actions-docker.git](https://github.com/dishalahoti16/cicd-github-actions-docker.git)
+git clone https://github.com/dishalahoti16/cicd-github-actions-docker.git
 cd cicd-github-actions-docker
 ```
 
