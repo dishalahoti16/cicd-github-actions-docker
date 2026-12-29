@@ -126,11 +126,10 @@ http://localhost:3000
 
 ## 📸 Screenshots
 
-- **Live Application (`http://localhost:3000`):** *(<img width="1917" height="872" alt="1-live-app png" src="https://github.com/user-attachments/assets/c04e6355-cd43-4030-bae5-d0cc4f181d0c" />
-)*
-- **Running Container (`docker ps`):** *(Add screenshot here)*
-- **GitHub Actions Workflow Run:** *(Add screenshot here)*
-- **Docker Hub Repository:** *(Add screenshot here)*
+- **Live Application (`http://localhost:3000`):** *<img width="1917" height="872" alt="1-live-app png" src="https://github.com/user-attachments/assets/c04e6355-cd43-4030-bae5-d0cc4f181d0c" />
+*
+- **GitHub Actions Workflow Run:** *<img width="1917" height="860" alt="3-github-actions png" src="https://github.com/user-attachments/assets/ee4f3f84-5a8f-49b4-9142-6ea6df8d4587" />
+*
 
 ---
 
