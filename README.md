@@ -127,10 +127,7 @@ http://localhost:3000
 ## 📸 Screenshots
 
 - **Live Application (`http://localhost:3000`):** *<img width="1917" height="872" alt="1-live-app png" src="https://github.com/user-attachments/assets/c04e6355-cd43-4030-bae5-d0cc4f181d0c" />
-*
 - **GitHub Actions Workflow Run:** *<img width="1187" height="377" alt="github-actions png" src="https://github.com/user-attachments/assets/cab4572f-724d-4a32-bc7f-be7feb1d071e" />
-*
-*
 
 ---
 
