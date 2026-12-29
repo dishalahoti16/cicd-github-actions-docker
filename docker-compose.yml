@@ -1,0 +1,7 @@
+services:
+  nodejs-app:
+    image: dishalahoti/nodejs-demo-app:latest
+    container_name: nodejs-demo-container
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
